@@ -1,0 +1,22 @@
+name = "sarnak"
+version = "1.0.0"
+defaultTargets = ["Sarnak"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[require]]
+name = "GRH"
+path = "upstream/grh/grh-compact"
+
+[[require]]
+name = "ordinary_chowla"
+path = "upstream/chowla"
+
+[[lean_lib]]
+name = "Sarnak"
+srcDir = "proof"
+roots = ["ExactTargets", "SarnakBlocks", "FromAffine", "FromHalfPlane", "Sarnak"]
+moreLeanArgs = ["-DautoImplicit=false", "-DwarningAsError=true"]

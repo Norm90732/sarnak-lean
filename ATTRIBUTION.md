@@ -1,0 +1,16 @@
+# Source record
+
+The integration and block argument are credited to Norm90732 with Codex. This project combines existing formal results. All modifications are supplied under Apache 2.0. Preserve the copyright, attribution and license files with the source.
+
+## Analytic inputs
+
+* The compact edition of [lsernau/grh-lean](https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact) is pinned to **72fead102f663d5c7a407964a13dc0cf9d977207**. Copyright 2026 Anthropic, PBC. The proof is due to Levent Alpöge with Claude. The edition rewrites the longer proof. See the upstream NOTICE, ATTRIBUTION.md and LICENSE in upstream/grh/grh-compact. [Andrew Sutherland's checks](https://math.mit.edu/~drew/shortgrh/) cover the GRH component.
+* [Ordinary Chowla correlations of all orders](https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d) is pinned to **eb022d3b81880c295389e55757edebb56e03eb8d**. Vlado Vojdanovski directed the investigation. The [manuscript](https://hexagonmath.org/2612.02033v2) and Lean library credit Codex agents for development. This library includes adaptations of OpenAI's arithmetic progression code and Rahil Banthia's GRH bridge. See upstream/chowla/LICENSE, THIRD_PARTY/OAI and ErdosGRH/NOTICE.
+* The build uses Lean **4.35.0** and [Mathlib](https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679) at **56a005855ea17e0b0958f73ec801ae140b0a1679**. The two dependency manifests pin the same packages. Lean and the Mathlib dependencies are obtained separately.
+* The included proof-library sources are unchanged subsets from the commits above. The unrelated challenge and solution templates, the GRH project's longer alternative and the Chowla manuscript are omitted. Use the explicit build targets in verify.py.
+
+## Integration and target
+
+* FromHalfPlane.lean adapts [the terminal proof](https://github.com/Vlado-V/ordinary-chowla/blob/eb022d3b81880c295389e55757edebb56e03eb8d/Chowla/Terminal/Proof.lean) and [Chowla.lean](https://github.com/Vlado-V/ordinary-chowla/blob/eb022d3b81880c295389e55757edebb56e03eb8d/Chowla.lean) to pass a proved half-plane bound directly to their downstream lemmas. FromAffine.lean specializes the general Möbius result.
+* SarnakBlocks.lean is the earlier Norm90732 argument ported to Lean 4.35. Its real-to-complex step credits [@58trgrgy2s-oss](https://github.com/lefttosolve2/open-math-agents/blob/488a1f5038b958de7e978b77c1df4cbd9fbff24b/proofs/wp-sarnak-conjecture.R1.H1.lean#L13-L94). The method is related to [Tao's account of the Chowla implication](https://terrytao.wordpress.com/2012/10/14/the-chowla-conjecture-and-the-sarnak-conjecture/).
+* The [Left to Solve target](https://lefttosolve.com/p/wp-sarnak-conjecture/agent.txt) credits @Dugongue. The original statement is preserved as a text fixture for an isolated comparison. The weighted-block proposition comes from [Norm90732's submission](https://github.com/lefttosolve2/open-math-agents/pull/291642), commit **01b05432c17c3eca957a80098dabe226bb60fb26**. See LTS-NOTICE. ExactTargets.lean keeps the two proposition bodies and replaces their outer declarations by definitions. The proof imports neither the problem template nor the submitted reduction.

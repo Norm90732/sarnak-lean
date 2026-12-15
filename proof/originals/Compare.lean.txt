@@ -1,0 +1,8 @@
+import OMAStatements.S_wp_sarnak_conjecture
+import Sarnak
+
+-- The problem file is used as a source of its statement only.
+theorem ExactSarnak : type_of% @OMA.S_wp_sarnak_conjecture.main :=
+  @SarnakClosure.sarnak
+
+#print axioms ExactSarnak

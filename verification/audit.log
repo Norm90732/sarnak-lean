@@ -1,0 +1,8 @@
+'LFunction_ne_zero_of_half_lt_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarnakClosure.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarnakClosure.even_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarnakClosure.mobius_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarnakBlocks.concentration_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarnakBlocks.sarnak_of_even_correlations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarnakClosure.weighted_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SarnakClosure.sarnak' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,52 @@
+grh-bridge-lean: primes in arithmetic progressions, uniformly in the modulus, from GRH for
+Dirichlet L-functions, with the hypothesis discharged by the Lean proof of GRH.
+Copyright 2026 Rahil Banthia
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The following files contain modified code from lsernau/grh-lean @ 72fead1
+(https://github.com/lsernau/grh-lean), Copyright 2026 Anthropic, PBC, licensed under the
+Apache License, Version 2.0 (a copy is in LICENSE-grh-lean):
+
+- ErdosGRH/Bridge/EntireL.lean: from grh/src/Lib/Analytic/EntireLFunction.lean
+  (analyticAt_entireL, entireL_ne_zero, LSeriesHasSum_mul_vonMangoldt).
+- ErdosGRH/Bridge/Growth.lean: from grh/src/Lib/Analytic/PrimeNumberTheorem/LFunctionGrowth.lean,
+  lines 30-275 (through norm_regularL_le_linear).
+- ErdosGRH/Bridge/Defs.lean: the definitions entireL and regularL.
+
+Changes: namespace New -> ErdosGRH, coercions made explicit, deprecated lemma names updated,
+names qualified; the new statement norm_entireL_le is added.
+
+grh-lean's NOTICE reads, in part: "GRH: a Lean 4 proof of the Generalized Riemann Hypothesis for
+Dirichlet L-functions. Copyright 2026 Anthropic, PBC. This product is a rewriting of Levent
+Alpöge's Lean proof." grh-lean's ATTRIBUTION.md records that these adapted declarations in turn
+adapt Mathlib (copyright the Mathlib authors, Apache License, Version 2.0):
+norm_regularL_le_linear adapts LSeries_tendsto_sub_mul_nhds_one_of_tendsto_sum_div_aux₃
+(Mathlib/NumberTheory/LSeries/SumCoeff.lean); LSeriesHasSum_mul_vonMangoldt adapts
+ArithmeticFunction.vonMangoldt.eqOn_LFunctionResidueClassAux
+(Mathlib/NumberTheory/LSeries/PrimesInAP.lean); entireL_ne_zero adapts
+DirichletCharacter.continuousOn_neg_logDeriv_LFunctionTrivChar₁
+(Mathlib/NumberTheory/LSeries/DirichletContinuation.lean).
+
+ErdosGRH/Discharged.lean and ErdosGRH/SmokeFinal.lean import the theorems riemannHypothesis,
+riemannZeta_eq_zero_re and LFunction_ne_zero_of_half_lt_re from grh-lean (grh-compact,
+src/Main.lean) as a Lake dependency; the other files import only src/Statements.lean from it.
+
+This product depends on, but does not include, Lean 4 (https://github.com/leanprover/lean4),
+Mathlib (https://github.com/leanprover-community/mathlib4) and grh-lean, all under the Apache
+License, Version 2.0, and Mathlib's dependencies, fetched at the revisions in lake-manifest.json.
+
+
+Modifications in the ordinary Chowla project
+The files in Bridge have been adapted for Lean's module system.
+The Corollaries directory is omitted.
+The input proposition from grh-compact (Copyright 2026 Anthropic, PBC) is
+restated inside ErdosGRH. The upstream test and discharge wrappers are omitted.
+The project supplies its own application of the nonvanishing theorem.
+Source https://github.com/anotb/grh-bridge-lean/tree/ab0e8163e21bc233c03754a61094256d8d1bb962
+
+The contour shift in ErdosGRH/Bridge/Engine.lean is generalized to a
+regular term satisfying the same strip estimates. The modules
+Chowla/PrimeTwist/Pole.lean and Chowla/PrimeTwist/TwistedEngine.lean adapt
+the integration arguments of Bridge/MainTerm.lean and Bridge/Engine.lean
+to a translated pole, giving sharp bounds uniform in the real frequency.

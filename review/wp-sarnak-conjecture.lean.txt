@@ -1,0 +1,8 @@
+import OMAStatements.S_wp_sarnak_conjecture
+import Sarnak
+
+-- Problem: Sarnak conjecture
+-- Credit: @Norm90732
+
+theorem OMA.solution : type_of% @OMA.S_wp_sarnak_conjecture.main := by
+  exact @SarnakClosure.sarnak

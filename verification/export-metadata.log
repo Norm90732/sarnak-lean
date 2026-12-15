@@ -1,0 +1,9 @@
+{'exporter': {'name': 'lean4export', 'version': '3.1.0'}, 'format': {'version': '3.1.0'}, 'lean': {'githash': 'eb6cafb7290e8bd5f2937522d8d804f58f02bafc', 'version': '4.35.0'}}
+Theorem SarnakClosure.even_correlations type 4537333 proof 4538258
+Theorem LFunction_ne_zero_of_half_lt_re type 93366791 proof 93367721
+Theorem SarnakClosure.ordinary type 4515712 proof 122259383
+Theorem SarnakClosure.mobius_even type 4471892 proof 122259386
+Theorem SarnakClosure.sarnak type 1270577 proof 122259389
+Theorem SarnakClosure.weighted_concentration type 122259390 proof 122259391
+Axiom records ['Classical.choice', 'Quot.sound', 'propext']
+Both conclusions and all four intermediate results present. Only the three expected axiom records.

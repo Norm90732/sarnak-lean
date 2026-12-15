@@ -1,0 +1,38 @@
+2026-12-14T23:04:41Z  Sarnak and H2 match the original propositions
+2026-12-14T23:04:41Z  Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+2026-12-14T23:06:00Z  Sarnak and H2 match the original propositions
+2026-12-14T23:06:01Z  Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+2026-12-15T00:23:32Z  Sarnak and H2 match the original propositions
+2026-12-15T00:23:32Z  Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+2026-12-15T00:23:33Z  All Mathlib dependency revisions match
+2026-12-15T00:23:33Z  Starting grh
+2026-12-15T00:23:38Z  Passed grh
+2026-12-15T00:23:38Z  Starting chowla
+2026-12-15T00:23:42Z  Passed chowla
+2026-12-15T00:23:43Z  Starting ExactTargets
+2026-12-15T00:23:50Z  Passed ExactTargets
+2026-12-15T00:23:50Z  Starting SarnakBlocks
+2026-12-15T00:23:55Z  Passed SarnakBlocks
+2026-12-15T00:23:55Z  Starting FromAffine
+2026-12-15T00:23:59Z  Passed FromAffine
+2026-12-15T00:23:59Z  Starting FromHalfPlane
+2026-12-15T00:24:09Z  Passed FromHalfPlane
+2026-12-15T00:24:09Z  Starting Sarnak
+2026-12-15T00:24:14Z  Passed Sarnak
+2026-12-15T00:24:14Z  Starting audit
+2026-12-15T00:24:18Z  Passed audit
+2026-12-15T00:24:18Z  Allowed axioms only for LFunction_ne_zero_of_half_lt_re, SarnakClosure.ordinary, SarnakClosure.even_correlations, SarnakClosure.mobius_even, SarnakBlocks.concentration_of_even, SarnakBlocks.sarnak_of_even_correlations, SarnakClosure.weighted_concentration, SarnakClosure.sarnak
+2026-12-15T00:24:18Z  Starting statement-only
+2026-12-15T00:24:22Z  Passed statement-only
+2026-12-15T00:24:22Z  Starting original-type
+2026-12-15T00:24:26Z  Passed original-type
+2026-12-15T00:24:26Z  Allowed axioms only for ExactSarnak
+2026-12-15T00:24:26Z  Starting export
+2026-12-15T00:29:00Z  Passed export
+2026-12-15T00:29:03Z  Export size 6807601218 bytes, SHA-256 4856c48c20282a68059bb4d88c6853928518ae03e1582a3b747b76b9dc4dbbe2
+2026-12-15T00:29:03Z  Starting con-ron
+2026-12-15T00:31:49Z  Passed con-ron
+2026-12-15T00:31:49Z  Starting kernel
+2026-12-15T01:00:52Z  Passed kernel
+2026-12-15T01:00:55Z  Full proof replay completed
+2026-12-15T01:00:55Z  Finished

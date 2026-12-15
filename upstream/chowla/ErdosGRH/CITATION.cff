@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "grh-bridge-lean: primes in arithmetic progressions from the Lean proof of GRH"
+abstract: >-
+  A Lean 4 proof that GRH for Dirichlet L-functions implies
+  psi(x; q, a) = x/phi(q) + O(sqrt(x) log^4(qx)) uniformly in the modulus q, with
+  corollaries for prime gaps, the least prime in an arithmetic progression, and
+  rationally aligned coverings in Erdős problem 687; the hypothesis is discharged
+  against the Lean proof of GRH (lsernau/grh-lean).
+authors:
+  - family-names: Banthia
+    given-names: Rahil
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/anotb/grh-bridge-lean"
+keywords:
+  - Lean 4
+  - generalized Riemann hypothesis
+  - primes in arithmetic progressions
+  - Linnik's theorem
+  - Erdős problems

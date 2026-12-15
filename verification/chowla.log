@@ -1,0 +1,162 @@
+⚠ [9164/9423] Replayed OAI.Combinatorics.Progressions.Estimates.RationalRowReduction
+warning: OAI/Combinatorics/Progressions/Estimates/RationalRowReduction.lean:233:9: `Matrix.linearIndependent_cols_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_col_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  Matrix.linearIndependent_cols̵_iff_isUnit
+⚠ [9370/9642] Replayed OAI.Combinatorics.Progressions.Nilpotent.BCHChartCutoffSmooth
+warning: OAI/Combinatorics/Progressions/Nilpotent/BCHChartCutoffSmooth.lean:302:30: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9371/9642] Replayed OAI.Combinatorics.Progressions.Nilpotent.BCHConjugationLinear
+warning: OAI/Combinatorics/Progressions/Nilpotent/BCHConjugationLinear.lean:588:88: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: OAI/Combinatorics/Progressions/Nilpotent/BCHConjugationLinear.lean:887:26: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9513/9642] Replayed OAI.Combinatorics.Progressions.Polynomial.CRTPolynomialChargeBound
+warning: OAI/Combinatorics/Progressions/Polynomial/CRTPolynomialChargeBound.lean:371:6: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9714/9912] Replayed Chowla.MarkedGraph.Graph
+warning: Chowla/MarkedGraph/Graph.lean:66:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9834/9912] Replayed ErdosGRH.Bridge.Kernel
+warning: ErdosGRH/Bridge/Kernel.lean:23:38: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9836/9912] Replayed ErdosGRH.Bridge.VerticalBound
+warning: ErdosGRH/Bridge/VerticalBound.lean:80:41: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ErdosGRH/Bridge/VerticalBound.lean:81:9: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ErdosGRH/Bridge/VerticalBound.lean:165:45: Variable name `hσ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hσ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9837/9912] Replayed ErdosGRH.Bridge.Engine
+warning: ErdosGRH/Bridge/Engine.lean:157:11: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ErdosGRH/Bridge/Engine.lean:157:11: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [9938/10056] Replayed Chowla.Adapted.Metric
+warning: Chowla/Adapted/Metric.lean:69:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Chowla/Adapted/Metric.lean:71:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [9942/10056] Replayed Chowla.MarkedGraph.Branches
+warning: Chowla/MarkedGraph/Branches.lean:85:53: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9946/10056] Replayed Chowla.Terminal.Initial
+warning: Chowla/Terminal/Initial.lean:77:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Chowla/Terminal/Initial.lean:77:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Chowla/Terminal/Initial.lean:79:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Chowla/Terminal/Initial.lean:79:19: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Chowla/Terminal/Initial.lean:81:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [10081/10227] Replayed ErdosGRH.Bridge.PsiAP
+warning: ErdosGRH/Bridge/PsiAP.lean:295:21: Variable name `hGRH` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hGRH
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [10766/10787] Replayed OAI.Combinatorics.Progressions.Fourier.ExponentialBohrVolume
+warning: OAI/Combinatorics/Progressions/Fourier/ExponentialBohrVolume.lean:789:66: Unused tactic linter: `norm_num` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [10881/11047] Replayed OAI.Combinatorics.Progressions.Probability.ScaledArrayLaw
+warning: OAI/Combinatorics/Progressions/Probability/ScaledArrayLaw.lean:406:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [10890/11047] Replayed OAI.Combinatorics.Progressions.Estimates.LowerTriangularMinor
+warning: OAI/Combinatorics/Progressions/Estimates/LowerTriangularMinor.lean:39:5: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  Matrix.linearIndependent_rows̵_iff_isUnit
+⚠ [10952/11047] Replayed OAI.Combinatorics.Progressions.Estimates.ScalarDominatedSlack
+warning: OAI/Combinatorics/Progressions/Estimates/ScalarDominatedSlack.lean:275:27: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [11133/11228] Replayed OAI.Combinatorics.Progressions.Lattices.StrideSelectedResidueBadProduct
+warning: OAI/Combinatorics/Progressions/Lattices/StrideSelectedResidueBadProduct.lean:699:36: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: OAI/Combinatorics/Progressions/Lattices/StrideSelectedResidueBadProduct.lean:838:36: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [11220/11449] Replayed OAI.Combinatorics.Progressions.Estimates.SampledCommonSlice
+warning: OAI/Combinatorics/Progressions/Estimates/SampledCommonSlice.lean:107:28: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: OAI/Combinatorics/Progressions/Estimates/SampledCommonSlice.lean:310:22: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [11285/11449] Replayed OAI.Combinatorics.Progressions.Fourier.PivotAnnihilatorFrequencyCode
+warning: OAI/Combinatorics/Progressions/Fourier/PivotAnnihilatorFrequencyCode.lean:138:28: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [12113/12213] Replayed OAI.Combinatorics.Progressions.Estimates.MixedRootLosses
+warning: OAI/Combinatorics/Progressions/Estimates/MixedRootLosses.lean:601:31: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: OAI/Combinatorics/Progressions/Estimates/MixedRootLosses.lean:628:31: Unused tactic linter: `rfl` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (12332 jobs).
